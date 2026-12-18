@@ -22,6 +22,10 @@ as a server admin, exempt a role (if you want to) and turn on the relay for the 
 use `;anon wl list` to see who's exempt and `;anon wl remove @moderators` to
 remove the role. `;anon off` stops the relay and keeps your whitelist.
 
+## features 
+
+message order preserved queueing, whitelist (message relay exemptions) for users & roles  
+
 ## running locally
 
 you'll need python 3.10+ and a discord bot with **message content intent** enabled.

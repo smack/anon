@@ -96,7 +96,12 @@ class AnonWebhooks:
                 content=message.content or None,
                 username=message.author.display_name,
                 avatar_url=message.author.display_avatar.url,
-                allowed_mentions=discord.AllowedMentions.none(),
+                allowed_mentions=discord.AllowedMentions(
+                    users=True,
+                    roles=False,
+                    everyone=False,
+                    replied_user=False,
+                ),
                 files=files,
                 wait=True,
                 silent=True,

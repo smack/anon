@@ -1,0 +1,48 @@
+# secrets: only the examples are kept
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# what the bot writes while it runs
+data/
+logs/
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# editors: the shared VS Code settings are kept, the rest is personal
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sw?
+*.suo
+.claude/
+
+# operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# other stuff
+
+tests/

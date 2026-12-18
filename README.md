@@ -8,19 +8,17 @@
   </tr>
 </table>
 
-## quick example
+## commands
 
-<img src="./assets/showcase.gif" alt="anon reposting messages in discord" width="800">
+only server admins can use these commands. the default prefix is `;`.
 
-as a server admin, exempt a role (if you want to) and turn on the relay for the rest of the server.
-
-```text
-;anon wl add @moderators
-;anon on
-```
-
-use `;anon wl list` to see who's exempt and `;anon wl remove @moderators` to
-remove the role. `;anon off` stops the relay and keeps your whitelist.
+<table>
+  <tr><td>anon on</td><td>enable reposts across the server</td></tr>
+  <tr><td>anon off</td><td>stop reposts without clearing the whitelist</td></tr>
+  <tr><td>anon wl add @member</td><td>exempt a member or role from reposts</td></tr>
+  <tr><td>anon wl remove @member</td><td>remove a member or role from the whitelist</td></tr>
+  <tr><td>anon wl list</td><td>see who's exempt and who added them</td></tr>
+</table>
 
 ## features 
 
